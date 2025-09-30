@@ -1,4 +1,3 @@
-// src/LogViewer.cpp
 #include "LogViewer.h"
 #include <iostream>
 #include <chrono>

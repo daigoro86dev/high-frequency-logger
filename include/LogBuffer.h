@@ -1,4 +1,3 @@
-// include/LogBuffer.h
 #pragma once
 #include <string>
 #include <vector>

@@ -1,4 +1,3 @@
-// src/LogBuffer.cpp
 #include "LogBuffer.h"
 
 LogBuffer::LogBuffer(size_t capacity)

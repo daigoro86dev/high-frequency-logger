@@ -1,4 +1,3 @@
-// include/Logger.h
 #pragma once
 #include <string>
 #include <memory>
