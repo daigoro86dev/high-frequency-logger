@@ -1,16 +1,20 @@
 // include/LogBuffer.h
 #pragma once
 #include <string>
-#include <queue>
-#include <mutex>
+#include <vector>
+#include <atomic>
 
 class LogBuffer
 {
 public:
-    void push(const std::string &message);
+    explicit LogBuffer(size_t capacity);
+
+    bool push(const std::string &message);
     bool pop(std::string &message);
 
 private:
-    std::queue<std::string> buffer_;
-    std::mutex mutex_;
+    std::vector<std::string> buffer_;
+    size_t capacity_;
+    std::atomic<size_t> head_;
+    std::atomic<size_t> tail_;
 };
